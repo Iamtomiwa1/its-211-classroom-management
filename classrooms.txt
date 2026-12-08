@@ -1,0 +1,3 @@
+101|ITS 211 - Programming|Todd Bonheyo|20
+102|Database Fundamentals|Alex Morgan|5
+103|Biology|Ayotomiwa P|10
